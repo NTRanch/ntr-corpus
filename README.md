@@ -17,7 +17,10 @@ not-for-all-audiences tag.
 > fictional adult characters only. No real person is depicted in any
 > item. This registry is metadata about that corpus.
 
-## Layout
+<div align="center">
+
+<details>
+<summary><strong>Layout</strong></summary>
 
 - `_catalog/` — the normalized catalog (JSONL, versioned v1–v8)
   with per-version changelogs, dedupe dispositions, verdict
@@ -30,7 +33,10 @@ not-for-all-audiences tag.
   adults only, license basis present), the corpus-factory contract,
   and the house standards for expressions, dialogue, and audio.
 
-## Admission in one paragraph
+</details>
+
+<details>
+<summary><strong>Admission in one paragraph</strong></summary>
 
 An item enters a lane only as Tier P: studio-original production,
 or third-party material whose rights holder granted redistribution,
@@ -39,7 +45,10 @@ reference material never enters a lane and is never uploaded
 anywhere. Rejected material is excluded on sight. No manifest, no
 admission.
 
-## Access to the media
+</details>
+
+<details>
+<summary><strong>Access to the media</strong></summary>
 
 Media lanes are published as gated datasets (one per lane) under
 the NiceThoughtsRanch Hugging Face organization as each lane's
@@ -48,9 +57,16 @@ agreement: 18+ / age of majority, fictional adults only, no real
 person depicted, no redistribution to minors, no use depicting
 real persons.
 
-## Rights
+</details>
+
+<details>
+<summary><strong>Rights</strong></summary>
 
 Registry contents © Nice Thoughts Ranch. The catalog's hashes and
 metadata are published so any holder of a corpus item can verify
 it against the record. Corpus media remains all rights reserved
 and is available only through the gated datasets above.
+
+</details>
+
+</div>
