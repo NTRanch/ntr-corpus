@@ -1011,70 +1011,75 @@
     "positive": "masterpiece, best quality, absurdres, anime coloring, cel shading, flat color, sharp lineart, vibrant colors, detailed eyes, shiny hair, 1girl, 1boy, hetero, hypnosis, netorare, wedding ring, spiral eyes, hotel room, red_hair, long_hair, dazed, cheating (relationship), entranced, uneven pupils, mismatched pupils, different sized pupils, one heart-shaped pupil, one spiral pupil",
     "negative": "worst quality, low quality, lowres, blurry, jpeg_artifacts, watermark, signature, text, logo, realistic, photorealistic, 3d, cgi, sketch, chibi, super_deformed, bad_anatomy, bad_hands, bad_feet, extra_fingers, missing_fingers, extra_limbs, fused_fingers, deformed, cropped, out_of_frame, young, loli, child, teen, shota, multiple_girls, twins, multiple_persona"
    }
+  },
+  {
+   "id": "img-h-e9",
+   "label": "H-E9 predator grin",
+   "status": "KEEPER",
+   "basis": "Owner verdict 2026-11-23 (candidate walk): admitted as keeper. Pax gate: full land.",
+   "file": "img-h-e9.png",
+   "primo_path": "~/ntr-corpus/images/_candidates/specs-h-v11/img-h-e9.png",
+   "sha256": "500c43cf87b8e1f7d7547a73162314d42ec6005fdf6df3901f5e0ac74393ad31",
+   "recipe": {
+    "checkpoint": "Iris.safetensors",
+    "seed": 9769,
+    "steps": 28,
+    "cfg": 5.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "width": 832,
+    "height": 1216,
+    "positive": "masterpiece, best quality, absurdres, anime coloring, cel shading, flat color, sharp lineart, vibrant colors, detailed eyes, shiny hair, 1girl, solo, adult woman, long black hair, cow print bikini, bell collar, smirk, grin, half-closed eyes, blush, looking down, confident, teasing, upper body, bedroom, indoors",
+    "negative": "worst quality, low quality, lowres, blurry, jpeg_artifacts, watermark, signature, text, logo, realistic, photorealistic, 3d, cgi, sketch, chibi, super_deformed, bad_anatomy, bad_hands, bad_feet, extra_fingers, missing_fingers, extra_limbs, fused_fingers, deformed, cropped, out_of_frame, young, loli, child, teen, shota, multiple_girls, twins, multiple_persona"
+   },
+   "dataset_upload": "NiceThoughtsRanch/ntr-corpus-images:images/_candidates/specs-h-v11/img-h-e9.png — present in dataset, LFS sha256 verified 2026-11-23"
+  },
+  {
+   "id": "img-h-s10",
+   "label": "H-S10 self-proposed arrangement (fenced)",
+   "status": "KEEPER",
+   "basis": "Owner verdict 2026-11-23 (candidate walk): admitted as keeper. Pax gate: land.",
+   "file": "img-h-s10.png",
+   "primo_path": "~/ntr-corpus/images/_candidates/specs-h-v11/img-h-s10.png",
+   "sha256": "8f430559498627ad647cd2f6ad5514331f7ae341e60b1e5a1fdda9b762ce7879",
+   "recipe": {
+    "checkpoint": "Iris.safetensors",
+    "seed": 9823,
+    "steps": 28,
+    "cfg": 5.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "width": 832,
+    "height": 1216,
+    "positive": "masterpiece, best quality, absurdres, anime coloring, cel shading, flat color, sharp lineart, vibrant colors, detailed eyes, shiny hair, 1girl, solo, adult woman, gyaru, blonde hair, casual clothes, smirk, confident, apartment, indoors, leaning forward, holding money, transactional, cocky",
+    "negative": "worst quality, low quality, lowres, blurry, jpeg_artifacts, watermark, signature, text, logo, realistic, photorealistic, 3d, cgi, sketch, chibi, super_deformed, bad_anatomy, bad_hands, bad_feet, extra_fingers, missing_fingers, extra_limbs, fused_fingers, deformed, cropped, out_of_frame, young, loli, child, teen, shota, multiple_girls, twins, multiple_persona"
+   },
+   "dataset_upload": "NiceThoughtsRanch/ntr-corpus-images:images/_candidates/specs-h-v11/img-h-s10.png — present in dataset, LFS sha256 verified 2026-11-23"
+  },
+  {
+   "id": "img-cov-042-r4a",
+   "label": "cov-042 r4a — face-reveal recomposition, inverted face close-up",
+   "status": "KEEPER",
+   "basis": "Owner verdict 2026-11-23 (candidate walk): admitted as keeper — over Pax strike recommendation; owner governs. Banked unruled 2026-10-25; filed out of _struck-20261025-cov042/ into the keeper set on admission.",
+   "file": "img-cov-042-r4a.png",
+   "primo_path": "~/ntr-corpus/images/_candidates/eye-pass-retries-20261025/img-cov-042-r4a.png",
+   "sha256": "7a6cbdb7ce7be730c140cc36050c979f3036ed8f67af5428fba53486d150037b",
+   "recipe": {
+    "checkpoint": "Iris.safetensors",
+    "seed": 33120,
+    "steps": 28,
+    "cfg": 5.5,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "width": 832,
+    "height": 1216,
+    "positive": "masterpiece, best quality, absurdres, anime coloring, cel shading, flat color, sharp lineart, vibrant colors, detailed eyes, shiny hair, 1girl, 1boy, hetero, nakadashi, creampie, mating press, blonde_hair, long_hair, bedroom, legs up, overwhelmed, blush, heart, her face visible beside him, head turned to viewer, looking at viewer, orgasm face, orgasm, uneven eyes, asymmetric eyes, different pupils, one heart-shaped pupil, one spiral pupil, corrupted expression, tongue out",
+    "negative": "worst quality, low quality, lowres, blurry, jpeg_artifacts, watermark, signature, text, logo, realistic, photorealistic, 3d, cgi, sketch, chibi, super_deformed, bad_anatomy, bad_hands, bad_feet, extra_fingers, missing_fingers, extra_limbs, fused_fingers, deformed, cropped, out_of_frame, young, loli, child, teen, shota, multiple_girls, twins, multiple_persona, split screen, multiple panels, comic panels, collage, multiple views, diptych, triptych, panel layout, inset panel, storyboard, censor bar, mosaic censoring, censored, hidden face, face hidden, head hidden"
+   },
+   "dataset_upload": "NiceThoughtsRanch/ntr-corpus-images:images/_candidates/eye-pass-retries-20261025/img-cov-042-r4a.png — uploaded 2026-11-23 (commit 7e9ca6fc), LFS sha256 verified"
   }
  ],
- "candidates_awaiting_owner_verdict": [
-  {
-   "file": "specs-h-v11/img-h-e9.png",
-   "seed": 9769,
-   "note": "H-E9 predator grin, Pax gate full land; owner verdict pending"
-  },
-  {
-   "file": "specs-h-v11/img-h-s10.png",
-   "seed": 9823,
-   "note": "H-S10 self-proposed arrangement (fenced), Pax gate land; verdict pending"
-  },
-  {
-   "file": "specs-h-v11/img-h-s12-a/b/c.png",
-   "seed": 9770,
-   "note": "H-S12 arousal-swelling 3-state set, Pax gate land; verdict pending"
-  },
-  {
-   "file": "specs-h-v22/img-h-x4.png",
-   "seed": 19404,
-   "note": "Self-suckle act winner (tongue on lifted nipple); verdict pending"
-  },
-  {
-   "file": "specs-h-v29/img-h-x7-hand20805.png",
-   "seed": 20805,
-   "note": "x7 round 2 PARTIAL: one coherent gripping hand with spray at the left breast; pinching hand absent; no furniture (20802 has the hand but a table edge intrudes)"
-  },
-  {
-   "file": "specs-h-v35/img-h-e12-r1.png",
-   "seed": 21411,
-   "note": "E12 RETRY WINNER (Pax pick): strongest eye split yet (one rolled white, one open) + dual milk spray + squirt starburst. Delivered 19:1x for verdict."
-  },
-  {
-   "file": "specs-h-v35/img-h-s8t-final.png",
-   "seed": 21424,
-   "note": "S8 TANKARD RETRY FINAL: r4 act winner + deterministic royal-script lettering, sha bd365496. Pax-selected, awaiting verdict."
-  },
-  {
-   "file": "eye-pass-retries-20261025/img-cov-042-r3a.png",
-   "seed": 33191,
-   "note": "cov-042 redo r3a: face visible, uneven corrupted orgasm (magenta swirl heart eye vs white heart-pupil eye). Pax STRONG PASS. Banked unruled; cov-042 slot parked for owner circle-back."
-  },
-  {
-   "file": "eye-pass-retries-20261025/img-cov-042-r3b.png",
-   "seed": 33192,
-   "note": "cov-042 redo r3b: uneven eyes land (blue heart vs magenta), composition tangles. Pax PARTIAL. Banked unruled; slot parked."
-  },
-  {
-   "file": "eye-pass-retries-20261025/img-cov-042-r4a.png",
-   "seed": 33120,
-   "note": "cov-042 r4a: same-seed face-reveal attempt on r2; base scene did not hold (recomposed inverted face close-up). Banked unruled; slot parked."
-  },
-  {
-   "file": "eye-pass-retries-20261025/img-cov-042-r4b.png",
-   "seed": 33193,
-   "note": "cov-042 r4b: same-prompt face-reveal attempt; base scene did not hold. Banked unruled; slot parked."
-  },
-  {
-   "file": "eye-pass-retries-20261025/img-hx-009-x2.png",
-   "seed": null,
-   "note": "hx-009 x-ray composite x2: rimmed x-ray window over her CLOSED coat; gold rope harness + nipple clamp over the dark dress beneath; outside fully clothed. First render implementing the device. Verdict pending owner."
-  }
- ],
+ "candidates_awaiting_owner_verdict": [],
  "failed_rounds": [
   {
    "round": "specs-h-v30-x8",

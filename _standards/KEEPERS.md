@@ -8,7 +8,7 @@ ACCEPTED-BY-CONTINUATION = owner-directed round, carried forward unrejected.
 PAX-SELECTED = owner-directed round, Pax picked the winner, no separate verdict.
 SUPERSEDED = replaced or owner-rejected; record only, do not ship.
 
-Confirmed cards: 52 (incl. 1 superseded). Candidates awaiting verdict: 12.
+Confirmed cards: 55 (incl. 1 superseded). Candidates awaiting verdict: 0.
 
 ## House-LoRA gate
 
@@ -379,19 +379,35 @@ Pilot at **20 diverse keepers**, production candidate at **40**. Diversity rules
 - Basis: Owner keep 2026-10-25, retry row B2 cell 1 — over Pax FAIL-on-directive (symmetric spirals); owner governs.
 - Recipe: checkpoint=Iris.safetensors, seed=33111, steps=28, cfg=5.5, sampler=dpmpp_2m, scheduler=karras, width=832, height=1216
 
+### img-h-e9 — KEEPER
+- H-E9 predator grin
+- File: `~/ntr-corpus/images/_candidates/specs-h-v11/img-h-e9.png`
+- SHA-256: `500c43cf87b8e1f7d7547a73162314d42ec6005fdf6df3901f5e0ac74393ad31`
+- Basis: Owner verdict 2026-11-23 (candidate walk): admitted as keeper. Pax gate: full land.
+- Recipe: checkpoint=Iris.safetensors, seed=9769, steps=28, cfg=5.5, sampler=dpmpp_2m, scheduler=karras, width=832, height=1216
+
+### img-h-s10 — KEEPER
+- H-S10 self-proposed arrangement (fenced)
+- File: `~/ntr-corpus/images/_candidates/specs-h-v11/img-h-s10.png`
+- SHA-256: `8f430559498627ad647cd2f6ad5514331f7ae341e60b1e5a1fdda9b762ce7879`
+- Basis: Owner verdict 2026-11-23 (candidate walk): admitted as keeper. Pax gate: land.
+- Recipe: checkpoint=Iris.safetensors, seed=9823, steps=28, cfg=5.5, sampler=dpmpp_2m, scheduler=karras, width=832, height=1216
+
+### img-cov-042-r4a — KEEPER
+- cov-042 r4a — face-reveal recomposition, inverted face close-up
+- File: `~/ntr-corpus/images/_candidates/eye-pass-retries-20261025/img-cov-042-r4a.png`
+- SHA-256: `7a6cbdb7ce7be730c140cc36050c979f3036ed8f67af5428fba53486d150037b`
+- Basis: Owner verdict 2026-11-23 (candidate walk): admitted as keeper — over Pax strike recommendation; owner governs. Banked unruled 2026-10-25; filed out of _struck-20261025-cov042/ into the keeper set on admission.
+- Recipe: checkpoint=Iris.safetensors, seed=33120, steps=28, cfg=5.5, sampler=dpmpp_2m, scheduler=karras, width=832, height=1216
+
 ## Candidates awaiting owner verdict
-- `specs-h-v11/img-h-e9.png` (seed 9769) — H-E9 predator grin, Pax gate full land; owner verdict pending
-- `specs-h-v11/img-h-s10.png` (seed 9823) — H-S10 self-proposed arrangement (fenced), Pax gate land; verdict pending
-- `specs-h-v11/img-h-s12-a/b/c.png` (seed 9770) — H-S12 arousal-swelling 3-state set, Pax gate land; verdict pending
-- `specs-h-v22/img-h-x4.png` (seed 19404) — Self-suckle act winner (tongue on lifted nipple); verdict pending
-- `specs-h-v29/img-h-x7-hand20805.png` (seed 20805) — x7 round 2 PARTIAL: one coherent gripping hand with spray at the left breast; pinching hand absent; no furniture (20802 has the hand but a table edge intrudes)
-- `specs-h-v35/img-h-e12-r1.png` (seed 21411) — E12 RETRY WINNER (Pax pick): strongest eye split yet (one rolled white, one open) + dual milk spray + squirt starburst. Delivered 19:1x for verdict.
-- `specs-h-v35/img-h-s8t-final.png` (seed 21424) — S8 TANKARD RETRY FINAL: r4 act winner + deterministic royal-script lettering, sha bd365496. Pax-selected, awaiting verdict.
-- `eye-pass-retries-20261025/img-cov-042-r3a.png` (seed 33191) — cov-042 redo r3a: face visible, uneven corrupted orgasm (magenta swirl heart eye vs white heart-pupil eye). Pax STRONG PASS. Banked unruled; cov-042 slot parked for owner circle-back.
-- `eye-pass-retries-20261025/img-cov-042-r3b.png` (seed 33192) — cov-042 redo r3b: uneven eyes land (blue heart vs magenta), composition tangles. Pax PARTIAL. Banked unruled; slot parked.
-- `eye-pass-retries-20261025/img-cov-042-r4a.png` (seed 33120) — cov-042 r4a: same-seed face-reveal attempt on r2; base scene did not hold (recomposed inverted face close-up). Banked unruled; slot parked.
-- `eye-pass-retries-20261025/img-cov-042-r4b.png` (seed 33193) — cov-042 r4b: same-prompt face-reveal attempt; base scene did not hold. Banked unruled; slot parked.
-- `eye-pass-retries-20261025/img-hx-009-x2.png` — hx-009 x-ray composite x2: rimmed x-ray window over her CLOSED coat; gold rope harness + nipple clamp over the dark dress beneath; outside fully clothed. First render implementing the device. Verdict pending owner.
+
+None. The 12 banked candidates were ruled in the Owner candidate walk, 2026-11-23:
+3 admitted as keepers (img-h-e9, img-h-s10, img-cov-042-r4a — see above) and 9 struck —
+the H-S12 3-state set (img-h-s12-a/b/c), img-h-x4, img-h-x7-hand20805, img-h-e12-r1,
+img-h-s8t-final, img-hx-009-x2 (filed primo `_struck-20261123/`), and img-cov-042-r3a,
+img-cov-042-r3b, img-cov-042-r4b (remain in primo `_struck-20261025-cov042/`).
+Walk record: corpus-candidate-walk-20261123/WALK.md.
 
 ## Failed rounds (lessons kept)
 - **specs-h-v30-x8** — Right-hand distinguishability inpaint on x8 20604 FAILED all 4 seeds: 20901 fingers scrambled into the milk splash (crop-verified), 20902 green-yellow block artifact at the mouth, 20903/20904 splash masses. The v27 fist remains the best x8 hand state. Lesson: mask sat inside the milk-splash zone and the model filled it with splash; a tighter fist-only mask excluding the splash is the next lever.
